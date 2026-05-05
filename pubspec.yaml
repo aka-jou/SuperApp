@@ -1,0 +1,24 @@
+name: superapp
+description: Comparador inteligente de precios de súper.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_maps_flutter: ^2.10.0
+  geolocator: ^13.0.1
+  shared_preferences: ^2.3.0
+  supabase_flutter: ^2.5.0
+
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
